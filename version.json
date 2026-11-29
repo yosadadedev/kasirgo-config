@@ -1,10 +1,10 @@
 {
   "android": {
-    "minBuild": 136,
-    "latestBuild": 136,
+    "minBuild": 142,
+    "latestBuild": 142,
     "force": false,
     "version": "2.12.1",
-    "message": "Update KasirGo v2.10.3 tersedia 🚀\n\n1. KasirGo Kini Tersedia di iOS: KasirGo sekarang bisa diunduh dan digunakan di iPhone dan iPad melalui App Store.\nLink: linktr.ee/yosadalabs\n\n2. Sinkronisasi Cloud: Optimasi proses sinkronisasi data sekarang Lebih cepat dan lebih stabil.\n\n⚠️  Setelah update selesai, jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
+    "message": "Update KasirGo v2.12.1 tersedia 🚀\n\n1. Perbaikan Stok: Stok tidak lagi bertambah sendiri setelah transaksi dihapus atau diedit, dan penjualan tidak bisa melebihi stok yang tersedia.\n\n2. Perbaikan Pencarian Produk: Keyboard kini muncul normal saat kolom pencarian di Kasir disentuh.\n\n⚠️  Setelah update selesai, jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
     "videoUrl": "",
     "features": {
       "ads": {
