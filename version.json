@@ -1,7 +1,7 @@
 {
   "android": {
-    "minBuild": 145,
-    "latestBuild": 145,
+    "minBuild": 140,
+    "latestBuild": 140,
     "force": false,
     "version": "2.13.0",
     "message": "Update KasirGo v2.13.0 tersedia 🚀\n\n1. Import/Export Produk (Pro): Tambah atau perbarui banyak produk sekaligus lewat file Excel dari menu Kelola Produk.\n2. Import/Export Pelanggan: Pindahkan data pelanggan lewat file Excel dari menu Kelola Pelanggan.\n3. Kasir Lebih Cepat: Memilih produk dan menambah ke keranjang kini lebih responsif, terutama untuk toko dengan ratusan produk.\n\n⚠️  Setelah update selesai, jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
